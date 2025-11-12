@@ -1,16 +1,28 @@
-# subscription_manager
+# My Subscription App
 
-A new Flutter project.
+Flutterで作るサブスクリプション管理アプリ  
+契約しているサブスクを一覧・管理できるアプリです。
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 目的
+- Flutter学習
+- iOSシミュレータで動作確認
+- GitHubで進捗管理
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧩 機能予定
+- [ ] サブスク登録（名前・料金・更新日）
+- [ ] 登録済み一覧表示
+- [ ] 月ごとの支出合計
+- [ ] 通知機能（期限が近づいたら）
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧠 進捗ログ
+| 日付 | 内容 |
+|------|------|
+| 2025/11/10 | Flutter環境構築完了 |
+| 2025/11/11 | GitHubリポジトリ作成 |
+| 2025/11/12 | Hello World画面実装予定 |
